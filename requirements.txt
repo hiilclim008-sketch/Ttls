@@ -1,4 +1,2 @@
-pyTelegramBotAPI==4.22.1
-requests==2.32.3
-urllib3==2.2.2
-certifi==2024.7.4
+python-telegram-bot==21.6
+Flask==3.0.3
